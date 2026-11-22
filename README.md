@@ -1,9 +1,10 @@
 # AI-Security-Study-Group
 Meeting slots
-Saturday, 28 November . 12:30 to 14:00 UTC
-Sunday, 29 November · 09:00 to 10:30 UTC
+- Saturday, 28 November . 12:30 to 14:00 UTC
+- Sunday, 29 November · 09:00 to 10:30 UTC
+
 Google Meet joining info
-Video call link: https://meet.google.com/tdp-ryon-oep
+- Video call link: https://meet.google.com/tdp-ryon-oep
 
 ## Resources to Focus 
 ### Week-1 
