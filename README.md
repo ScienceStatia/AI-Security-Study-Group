@@ -6,6 +6,8 @@ Meeting slots
 Google Meet joining info
 - Video call link: https://meet.google.com/tdp-ryon-oep
 
+Connect with us on [Discord](https://discord.gg/BtbRf8QWW)
+
 ## Resources to Focus 
 ### Week-1 
 - [Jailbroken: How Does LLM Safety Training Fail?](https://arxiv.org/abs/2307.02483)
