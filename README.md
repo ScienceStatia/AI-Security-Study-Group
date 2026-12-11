@@ -7,8 +7,10 @@ Google Meet joining info
 - Video call link: https://meet.google.com/tdp-ryon-oep
 
 Connect with us on [Discord](https://discord.gg/BtbRf8QWW)
+New participants are always welcome; please feel free to join the server and ask any questions or join the meetings directly :).
+The discussions in the meeting will follow the itinerary below. 
 
-## Resources to Focus 
+## Resources to Focus On 
 ### Week-1 
 - [Jailbroken: How Does LLM Safety Training Fail?](https://arxiv.org/abs/2307.02483)
 - [Universal and Transferable Adversarial Attacks on Aligned Language Models](https://arxiv.org/abs/2307.15043)
